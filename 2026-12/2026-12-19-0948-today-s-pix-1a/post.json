@@ -1,0 +1,48 @@
+{
+ "id": "2026-12-19-0948-today-s-pix-1a",
+ "createdAt": "2026-12-19T17:48:08Z",
+ "source": "auto",
+ "brand": "today's pix",
+ "issue": {
+  "id": "post_5b70f12d-ebd0-4336-8551-00b64040943c",
+  "title": "'Tis the season for cheesy romance",
+  "url": "https://newsletters.pix-media.com/p/tis-the-season-for-cheesy-romance"
+ },
+ "caption": "With Christmas just around the corner, it's peak rom-com season. Five picks for your bingo card: Love Actually, The Holiday, The Christmas Fix, One Day in December, and Happiest Season. Which holiday romance trope is your favorite?",
+ "hashtags": [
+  "ChristmasMovies",
+  "HolidayRomance",
+  "LoveActually",
+  "TheHoliday",
+  "BookTok"
+ ],
+ "altText": [
+  "Cover: the Love Actually poster art of eight faces tied with a red ribbon, headline Fill up your Christmas rom-com bingo card, with five festive movies and books.",
+  "Pull quote: there's something comforting about the predictability of a good Christmas rom-com.",
+  "Pick one: Love Actually poster with a short blurb, streaming on Peacock.",
+  "Pick two: The Holiday poster with a short blurb, streaming on Disney+ and Hulu.",
+  "Pick three: The Christmas Fix book cover by Lucy Score with a short blurb.",
+  "Pick four: One Day in December book cover by Josie Silver with a short blurb.",
+  "Pick five: Happiest Season poster with a short blurb, streaming on Disney+ and Hulu.",
+  "Closing card with a sun illustration pointing to more picks worth your time in Today's Pix."
+ ],
+ "slides": [
+  "slide-01.jpg",
+  "slide-02.jpg",
+  "slide-03.jpg",
+  "slide-04.jpg",
+  "slide-05.jpg",
+  "slide-06.jpg",
+  "slide-07.jpg",
+  "slide-08.jpg"
+ ],
+ "cover": "default",
+ "postDay": "2026-12-19",
+ "buffer": {
+  "tiktok": "6b272e518853afb10bfb8d05 (failed: TikTok photo-post outage)",
+  "threads": "6b272e5bc7a6e541bd00cab8",
+  "twitter": "6b272e5f425e7504c471b2b4",
+  "bluesky": "6b272e64425e7504c471b2c0",
+  "instagram": "6b272e6cc7a6e541bd00cbf4"
+ }
+}
