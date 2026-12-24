@@ -1,0 +1,47 @@
+{
+ "id": "2026-12-23-0948-book-pix-1a",
+ "createdAt": "2026-12-23T17:48:06Z",
+ "source": "auto",
+ "brand": "book pix",
+ "issue": {
+  "id": "post_310ef30f-be13-4dff-8daa-1f75078ecc5a",
+  "title": "What to read based on your holiday mood",
+  "url": "https://newsletters.pix-media.com/p/what-to-read-based-on-your-holiday-mood"
+ },
+ "caption": "Christmas-maxxing or Grinching out? There’s a book for that. Letters from Father Christmas, The Dead of Winter, Winter: The Story of a Season, The Unhoneymooners and The Nightingale cover every holiday mood.",
+ "hashtags": [
+  "holidayreads",
+  "booktok",
+  "christmasbooks",
+  "bookrecommendations"
+ ],
+ "altText": [
+  "Green cover slide with the headline A book for every holiday mood and the line 5 reads for Christmas-maxxers, Grinches and everyone in between.",
+  "Pull quote slide reading It’s about time Krampus got his flowers, right?, from Pix editors on The Dead of Winter.",
+  "Pick slide for Letters from Father Christmas by J.R.R. Tolkien, showing the book cover of Father Christmas walking through snow.",
+  "Pick slide for The Dead of Winter: Beware the Krampus and Other Wicked Christmas Creatures by Sarah Clegg, with its dark red and green folklore cover.",
+  "Pick slide for Winter: The Story of a Season by Val McDermid, with its snowy landscape cover.",
+  "Pick slide for The Unhoneymooners by Christina Lauren, with its bright yellow tropical cover.",
+  "Pick slide for The Nightingale by Kristin Hannah, with its blue Eiffel Tower cover.",
+  "End slide with a line-drawn open book and the line More in Book Pix, every Tuesday, Thursday, and Sunday, with a Link in bio button."
+ ],
+ "slides": [
+  "slide-01.jpg",
+  "slide-02.jpg",
+  "slide-03.jpg",
+  "slide-04.jpg",
+  "slide-05.jpg",
+  "slide-06.jpg",
+  "slide-07.jpg",
+  "slide-08.jpg"
+ ],
+ "cover": "color-block",
+ "postDay": "2026-12-23",
+ "buffer": {
+  "tiktok": "6b2c7447b187c1e57c8de552",
+  "threads": "6b2c7450a67e7d5caa622b19",
+  "twitter": "6b2c7455cf4001168b46fbe6",
+  "instagram": "6b2c745db187c1e57c8df09d",
+  "bluesky": "6b2c7462fd474052d294f9e9"
+ }
+}
