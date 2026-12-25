@@ -1,0 +1,47 @@
+{
+ "id": "2026-12-24-0951-travel-pix-1a",
+ "createdAt": "2026-12-24T17:51:37Z",
+ "source": "auto",
+ "brand": "travel pix",
+ "issue": {
+  "id": "post_07ca2734-d3ae-45be-86b5-8833c21b864a",
+  "title": "Top movies, podcasts, and audiobooks for travel",
+  "url": "https://newsletters.pix-media.com/p/top-movies-podcasts-and-audiobooks-for-travel"
+ },
+ "caption": "Traveling for the holidays? Our team's tried-and-true picks for the road and the skies: Love Trapped, Good Hang with Amy Poehler, Power Ballad, Spider-Man: Brand New Day and Red Rising on audio. Which one's coming along?",
+ "hashtags": [
+  "holidaytravel",
+  "podcastrecommendations",
+  "movierecommendations",
+  "audiobooks"
+ ],
+ "altText": [
+  "Cover slide: a still of Spider-Man swinging between skyscrapers above the headline What we actually loved on the road this year, with the line 5 picks for the road or the skies, tested on our own trips.",
+  "Quote slide reading: An action movie happening inside your headphones, from Pix editors on Red Rising.",
+  "Pick slide for the podcast Love Trapped, showing its cover art with Clayton Echard and the newsletter's description of the story.",
+  "Pick slide for the podcast Good Hang with Amy Poehler, showing its cover art of Amy Poehler laughing and the newsletter's description.",
+  "Pick slide for the movie Power Ballad, streaming on Starz, showing its poster of Paul Rudd and Nick Jonas singing and the newsletter's description.",
+  "Pick slide for the movie Spider-Man: Brand New Day, available to rent, showing its poster and the newsletter's description.",
+  "Pick slide for the audiobook Red Rising by Pierce Brown, showing its red-winged cover and the newsletter's description.",
+  "End slide reading: More road-ready picks in our latest Travel Pix newsletter, with a Link in bio button."
+ ],
+ "slides": [
+  "slide-01.jpg",
+  "slide-02.jpg",
+  "slide-03.jpg",
+  "slide-04.jpg",
+  "slide-05.jpg",
+  "slide-06.jpg",
+  "slide-07.jpg",
+  "slide-08.jpg"
+ ],
+ "cover": "default",
+ "postDay": "2026-12-24",
+ "buffer": {
+  "instagram": "6b2dc5d63b7750b7ea5cb77b",
+  "tiktok": "6b2dc5df20526577bb26e288",
+  "threads": "6b2dc5e76a8dfd2bf794a2b7",
+  "twitter": "6b2dc5eb1190b2fe8465fe53",
+  "bluesky": "6b2dc5f11444d0e1aa19c9fc"
+ }
+}
