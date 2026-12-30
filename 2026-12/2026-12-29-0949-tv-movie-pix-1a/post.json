@@ -1,0 +1,43 @@
+{
+ "id": "2026-12-29-0949-tv-movie-pix-1a",
+ "createdAt": "2026-12-29T17:49:20Z",
+ "source": "auto",
+ "brand": "tv & movie pix",
+ "issue": {
+  "id": "post_97bbb62a-211f-4cbe-9eb9-2ae7de5455ec",
+  "title": "The best movies of 2026 you can stream right now",
+  "url": "https://newsletters.pix-media.com/p/the-best-movies-of-2026-you-can-stream-right-now"
+ },
+ "caption": "Lost track of what day it is? Same. Three for the couch this week: The Invite, one of the funniest movies of the year, The Twin, landing New Year's Day, and season 2 of One Night in Idaho: Catching a Killer.",
+ "hashtags": [
+  "whattowatch",
+  "theinvite",
+  "newonnetflix",
+  "truecrime"
+ ],
+ "altText": [
+  "TV & Movie Pix cover slide with a full-bleed still from The Invite of four dinner guests trading wary looks, under the headline For the week when no one knows what day it is.",
+  "Pull quote slide reading What’s better than one Jamie Dornan? Two., from Pix editors on The Twin.",
+  "Pick slide for The Invite, streaming on HBO Max, showing its poster of two couples around a dinner table, with the Pix editors' description.",
+  "Pick slide for The Twin, streaming Jan. 1 on Netflix, showing its poster of Jamie Dornan twice over a misty farmhouse, with the Pix editors' description.",
+  "Pick slide for One Night in Idaho: Catching a Killer, season 2 now streaming on Prime Video, showing its poster of three investigators beside police tape, with the Pix editors' description.",
+  "End slide with the line More in TV & Movie Pix, every Monday, Wednesday, and Friday, and a Link in bio button."
+ ],
+ "slides": [
+  "slide-01.jpg",
+  "slide-02.jpg",
+  "slide-03.jpg",
+  "slide-04.jpg",
+  "slide-05.jpg",
+  "slide-06.jpg"
+ ],
+ "cover": "full-bleed",
+ "postDay": "2026-12-29",
+ "buffer": {
+  "tiktok": "6b345d46929979eff78a4145",
+  "threads": "6b345d4d57756705bf884066",
+  "twitter": "6b345d52f825697b22879bd3",
+  "bluesky": "6b345d57f825697b2287a033",
+  "instagram": "6b345d3bee76f8b08e3d200a"
+ }
+}
