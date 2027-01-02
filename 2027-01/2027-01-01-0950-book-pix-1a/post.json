@@ -1,0 +1,47 @@
+{
+ "id": "2027-01-01-0950-book-pix-1a",
+ "createdAt": "2027-01-01T17:50:14Z",
+ "source": "auto",
+ "brand": "book pix",
+ "issue": {
+  "id": "post_dc733de5-367e-4b72-b4f2-e263b850984d",
+  "title": "The Pix team’s fave reads of 2026!",
+  "url": "https://newsletters.pix-media.com/p/the-pix-team-s-fave-reads-of-2026"
+ },
+ "caption": "Our team's favorite reads of 2026: 1873, A Hymn to Life, Alchemised, Blockers and Dungeon Crawler Carl. Financial history that feels current, a story that wrecks you into a million pieces, and more. Which one makes your 2027 list?",
+ "hashtags": [
+  "books",
+  "bookstagram",
+  "booktok",
+  "readinglist"
+ ],
+ "altText": [
+  "Cover slide in Book Pix green reading: The books our team couldn't put down in 2026, with the line 5 team favorites, from the 1873 crash to an 8-book dungeon crawl.",
+  "Pull quote slide: I've never been more ruined by or recommended a book more, from Pix editors on Alchemised.",
+  "Pick slide for 1873: The First Great Depression and the Making of the Modern World by Liaquat Ahamed, with its cover and a team member's recommendation.",
+  "Pick slide for A Hymn to Life by Gisèle Pelicot, with its cover showing the author and a team member's recommendation.",
+  "Pick slide for Alchemised by SenLinYu, with its gothic gated-castle cover and a team member's recommendation.",
+  "Pick slide for Blockers: Rebels in the Deep State by Michael Lewis, with its cover of blue and gold game pieces and a team member's recommendation.",
+  "Pick slide for Dungeon Crawler Carl by Matt Dinniman, with its yellow and black cover and a team member's recommendation.",
+  "End card with a line drawing of an open book: More in Book Pix, every Tuesday, Thursday, and Sunday, with a Link in bio button."
+ ],
+ "slides": [
+  "slide-01.jpg",
+  "slide-02.jpg",
+  "slide-03.jpg",
+  "slide-04.jpg",
+  "slide-05.jpg",
+  "slide-06.jpg",
+  "slide-07.jpg",
+  "slide-08.jpg"
+ ],
+ "cover": "color-block",
+ "postDay": "2027-01-01",
+ "buffer": {
+  "instagram": "6b3851c7392b2fb2d302ce49",
+  "tiktok": "6b3851cf4ded4d9c91420cdf",
+  "threads": "6b3851d75491fab350744123",
+  "twitter": "6b3851dc4ded4d9c91421078",
+  "bluesky": "6b3851e157624d7ef70ffa77"
+ }
+}
